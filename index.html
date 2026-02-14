@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كتاب عيد ميلادك Ghita</title>
+<style>
+  body { 
+    font-family: Arial,sans-serif; 
+    background:#ffe6f0; 
+    margin:0; 
+    display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    min-height:100vh; 
+    color:#ff0066; 
+    overflow-x:hidden;
+  }
+  .book { width:90%; max-width:700px; position:relative; }
+
+  .cover, .page { 
+    display:none; 
+    background:#fff0f5; 
+    padding:30px; 
+    border-radius:20px; 
+    box-shadow:0 10px 25px rgba(0,0,0,0.3); 
+    min-height:500px; 
+    position:relative; 
+    flex-direction:column; 
+    justify-content:space-between; 
+  }
+  .cover.active, .page.active { display:flex; }
+
+  h1,h2,p { 
+    color:#ff3366; 
+    text-shadow: 0 0 5px #ffb6c1; /* لمعة خفيفة */ 
+    margin:10px 0; 
+  }
+  .page-number { 
+    position:absolute; 
+    bottom:15px; 
+    left:50%; 
+    transform:translateX(-50%); 
+    font-size:18px; 
+    color:#ff3366; 
+    text-shadow: 0 0 5px #ffb6c1; 
+  }
+  
+  .navigation { 
+    display:flex; 
+    justify-content:space-between; 
+    margin-top:20px; 
+  }
+  .nav-btn { 
+    padding:10px 20px; 
+    border:none; 
+    border-radius:10px; 
+    background:#ff3366; 
+    color:#fff; 
+    cursor:pointer; 
+    font-size:16px; 
+    box-shadow:0 2px 5px rgba(0,0,0,0.3);
+  }
+  .nav-btn:hover { background:#ff6699; }
+  
+  #coverBtn { 
+    position:absolute; 
+    bottom:20px; 
+    left:50%; 
+    transform:translateX(-50%); 
+    padding:12px 25px; 
+    font-size:18px; 
+    border:none; 
+    border-radius:12px; 
+    background:#ff3366; 
+    color:#fff; 
+    cursor:pointer; 
+    box-shadow:0 2px 5px rgba(0,0,0,0.3);
+  }
+  #coverBtn:hover { background:#ff6699; }
+
+  /* قلوب متطايرة */
+  .heart { 
+    position:absolute; 
+    font-size:18px; 
+    animation:float 3s linear infinite; 
+    pointer-events:none; 
+  }
+  @keyframes float {
+    0% { transform:translateY(0) scale(1); opacity:1; }
+    100% { transform:translateY(-200px) scale(1.5); opacity:0; }
+  }
+
+  /* تأثير خلفية متدرجة متحركة على كل صفحة */
+  .page.active { 
+    background: linear-gradient(135deg, #ffe6f0, #fad0c4, #ffd1dc); 
+    animation: gradientShift 10s ease infinite; 
+  }
+  @keyframes gradientShift {
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+  }
+
+</style>
+</head>
+<body>
+
+<div class="book">
+
+  <!-- الغلاف -->
+  <div class="cover active" id="coverPage" style="background-image:url('cover.jpg'); background-size:cover; background-position:center;">
+    <button id="coverBtn">التالي</button>
+  </div>
+
+  <!-- صفحات الكتاب -->
+  <div class="page"><h1>كتاب صغير لعيد ميلادك 🥳🎂🎊✨</h1>
+    <p>الإهداء إلى أجمل إنسانة دخلت حياتي، إلى سبب ضحكتي وسعادتي فدنيا الخايبة هذي، اللي تخليني نرتاح وننسا تعب وهموم الدنيا 🫂 هذا الكتاب الصغير ولا الصفحات غي باش نقولك شحال كتعنيلي وشحال كيعنيلي نهار طلوعك يا القمر بحد ذاته 😊💗</p>
+    <p>🎂🍰💖✨</p>
+    <div class="page-number">❤️ 1 ❤️</div>
+    <div class="navigation"><button class="nav-btn prev">السابق</button><button class="nav-btn next">التالي</button></div>
+  </div>
+
+  <div class="page"><h2>الفصل الأول: نهار تزاديتي</h2>
+    <p>15 فيفري 2009، ولاول مرة غادي يخرج القمر، و يوري وينور الطريق للي ظلامت عليهم 😊💗</p>
+    <p>نهار تزاديتي مكاش غي نهار عادي كالايام، كان نهار تزاد فيه الفرحة ظهر فيه القمر لاول مرة وضوا لينا وبين ليا الطريق فهاد الدنيا، وتزادت فيه إنسانة غادي تبدلي حياتي كاملـة بلا ما نحس يا لوكان بكلمة منها صغيرة وبسيطة</p>
+    <p>منين عرفتك يا غيثوتي، وكلشي تبدل للأحسن، ووريتيني الدنيا بنظرة جديدة، نظرة فيها الأمل، وفيها الحب، وفيها دنيتي لي هيا نتي. 🎂💖✨</p>
+    <div class="page-number">❤️ 2 ❤️</div>
+    <div class="navigation"><button class="nav-btn prev">السابق</button><button class="nav-btn next">التالي</button></div>
+  </div>
+
+  <div class="page"><h2>الفصل الثاني: نتي فحياتي</h2>
+    <p>وجودك فحياتي ماشي صدفة، وجودك هو أجمل هدية عطاهالي الله 💖</p>
+    <p>كنلقى الراحة فالهدرة معاك، والفرحة فضحكتك، والأمان غي ملي نكون عارف بلي نتي بخير 🎂🍰</p>
+    <p>كل نهار كنحبك أكثر من اللي قبلو، وكل لحظة نحمد ربي حيت جمعني بيك او. نشاله تا حاجة متوقفنا من مشاكل وصداع كبار كانو ولا صغار 💖✨</p>
+    <div class="page-number">❤️ 3 ❤️</div>
+    <div class="navigation"><button class="nav-btn prev">السابق</button><button class="nav-btn next">التالي</button></div>
+  </div>
+
+  <div class="page"><h2>الفصل الثالث: تمنياتي ليك</h2>
+    <p>فهاد عيد الميلاد ديالك، كنتمنا ليك فرحة ما تكملش، وضحكة تبقى ديما مرسومة فوجهك، وأحلام كبيرة تتحقق وحدة بوحدة كيما يبغي قلبك و يسهلك فطريقك لي غانكون فسها اول داعم وسند وركيزة فيها 💖🎂</p>
+    <p>غنشاركك الضحك قبل الحزن، والنجاح قبل التعب، وكل لحظة زوينة تبغي تعيشيها نكون كطيف ليك ميفارقكش 🍰✨</p>
+    <div class="page-number">❤️ 4 ❤️</div>
+    <div class="navigation"><button class="nav-btn prev">السابق</button><button class="nav-btn next">التالي</button></div>
+  </div>
+
+  <div class="page"><h2>الفصل الرابع: وعد مني</h2>
+    <p>نوعدك نبقى ديما جنبك، فالأيام الحلوة قبل المرة، ونكون الشخص اللي يفرح لفرحك💗، ويوقف معاك فكل خطوة فحياتك 🎂💖</p>
+    <p>نوعدك نحبك بصح… حب يكبر مع الوقت، وما ينقصش مهما دازو السنين ورغم على كل المشاكل اللي واقعة والتوتر 🍰✨</p>
+    <div class="page-number">❤️ 5 ❤️</div>
+    <div class="navigation"><button class="nav-btn prev">السابق</button><button class="nav-btn next">التالي</button></div>
+  </div>
+
+  <div class="page"><h2>الخاتمة</h2>
+    <p>Happy birthday ya 3omri ❤️</p>
+    <p>Lyom nhar bzaf special hit tzadt fih ajmal insana 3raftha fhyati kolha 💗 ntmna lik Dhka wlbsma li matfar9ch wjhk nchlh , w lfrha li t3biii 9lbk 🫂😊 , w kolchi zwin ttmnayh ytha9e9 lik bd2idn lah 💖🎂✨</p>
+    <p>hablkk t3rfi belli wjoudk ya 3winati fhyati howa ahsen a7la w2fdl w 2rwe3 hadiya 3tahali rbi 🫂💗</p>
+    <p>Ykhlik lia dima snin daymaa nchlh ya 2e7la 9mra 9bltha wb yjma3ni bik flkhir w lfrh w nkonoo m3a b3d f bzaf dyel a3yad lmilaad jaya nchlh</p>
+    <p>Kanbghik bzaf ya ktkotiii Ghitaaa 🎂✨</p>
+    <p>from mustapha 😊🫂</p>
+    <div class="page-number">❤️ 6 ❤️</div>
+    <div class="navigation"><button class="nav-btn prev">السابق</button></div>
+  </div>
+
+</div>
+
+<script>
+function createHeart(){
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.style.left = Math.random()*90+'%';
+  heart.style.top = Math.random()*90+'%';
+  heart.innerText = ['💖','💗','🍰','🎂','✨'][Math.floor(Math.random()*5)];
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),3000);
+}
+setInterval(createHeart,500);
+
+const cover = document.getElementById("coverPage");
+const coverBtn = document.getElementById("coverBtn");
+const pages = document.querySelectorAll(".page");
+
+coverBtn.onclick = () => {
+  cover.classList.remove("active");
+  cover.style.display = "none";
+  pages[0].classList.add("active");
+}
+
+pages.forEach((page, i) => {
+  const prev = page.querySelector(".prev");
+  const next = page.querySelector(".next");
+  if(prev) prev.onclick = () => {
+    page.classList.remove("active");
+    if(i===0){ cover.style.display="block"; cover.classList.add("active"); } 
+    else { pages[i-1].classList.add("active"); }
+  }
+  if(next) next.onclick = () => {
+    page.classList.remove("active");
+    pages[i+1].classList.add("active");
+  }
+});
+</script>
+
+</body>
+</html>
